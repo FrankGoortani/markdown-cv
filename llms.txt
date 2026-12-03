@@ -9,6 +9,15 @@
 
 - [Résumé (PDF)](https://goortani.com/media/frank-goortani-cto-executive_2026.pdf): CTO résumé, regenerated 2026-09-21 from the reconciled career record.
 
+## Recent essays
+
+- ["Cost per Request" Is Not a Unit Cost](https://medium.com/@FrankGoortani/cost-per-request-is-not-a-unit-cost-17975684ae3d) (Nov 2026): AI unit economics measured per accepted outcome, not per model call.
+- [Approve the Stop Condition, Not Just the AI Budget](https://medium.com/@FrankGoortani/approve-the-stop-condition-not-just-the-ai-budget-b401347261e4) (Nov 2026): a one-page decision record for board-approved AI initiatives.
+- [Your AI Agents Need Rules About Who Decides, Not Another Network](https://architect.solutions/writing/repo-channel-protocol.html) (Nov 2026): the open Repo Channel Protocol for people and AI agents working through a GitHub repository.
+- ["95% Accurate" Is Not a Number Until You Know What Was Counted](https://medium.com/@FrankGoortani/95-accurate-is-not-a-number-until-you-know-what-was-counted-d237a04e59e4) (Nov 2026): what to ask about an AI accuracy claim.
+- ["Human in the Loop" Is a Claim You Have to Test](https://medium.com/@FrankGoortani/human-in-the-loop-is-a-claim-you-have-to-test-e6dd5ad8eab1) (Nov 2026): five tests for human review of AI output.
+- [A Logged Metric Is Not a Fix](https://medium.com/@FrankGoortani/a-logged-metric-is-not-a-fix-7dd3c0f770d7) (Aug 2026): measurement versus enforcement in async AI pipelines.
+
 ## Writing and presence
 
 - [Writing](https://architect.solutions/writing/): Essays on production AI and CTO leadership.
