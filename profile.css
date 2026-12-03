@@ -605,3 +605,66 @@ dd {
     position: static;
   }
 }
+
+/* Contact page (/contact/) */
+.contact-page {
+  padding: clamp(2.25rem, 5vw, 4rem) 0 clamp(2rem, 5vw, 3.5rem);
+}
+
+.contact-page h1 {
+  max-width: none;
+}
+
+button.button {
+  cursor: pointer;
+  color: var(--ink);
+}
+
+button.button.primary {
+  color: var(--surface);
+}
+
+.contact-card {
+  max-width: 44rem;
+  margin-top: 1.5rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent-strong);
+  background: var(--surface);
+}
+
+.contact-label {
+  margin: 0 0 0.35rem;
+  color: var(--quiet);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-email {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.contact-email a {
+  text-decoration: none;
+}
+
+.contact-status {
+  min-height: 1.4em;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.contact-more {
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+
+.contact-more h2 {
+  margin-bottom: 1rem;
+}

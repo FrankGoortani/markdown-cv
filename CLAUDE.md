@@ -8,6 +8,7 @@ Frank Goortani's professional profile site, served by GitHub Pages from the `gh-
 |---|---|---|
 | `/` (`index.html`) | Professional profile, Person / ProfilePage JSON-LD (`#person` is the shared entity for all of Frank's sites) | yes |
 | `/cv/` | Full CV. **Generated**, do not edit by hand (see below) | yes |
+| `/contact/` | Contact page: email with copy button, mail-app link, LinkedIn. Every "Contact" nav/button points here (the bare `mailto:` did nothing for visitors without a mail client). No form backend | no |
 | `/resume/`, `/resume-cto/`, `/resume-master/` | Download cards for the résumé PDFs in `media/` | no |
 | `/resume-*/` others | Redirects to `/resume-cto/` | no |
 | `/terminal/`, `/short/`, `/magazine/` | Redirect stubs to `/cv/` (the old alternate modes were removed 2026-11-12) | no |
