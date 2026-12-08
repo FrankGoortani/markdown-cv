@@ -519,8 +519,7 @@ dd {
   font-weight: 600;
 }
 
-.cv-when,
-.cv-sub {
+.cv-when {
   margin-bottom: 0.3rem;
   color: var(--warm);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
