@@ -6,8 +6,8 @@
 
 - [Professional profile](https://goortani.com/): Current public career summary and contact information.
 - [Full CV](https://goortani.com/cv/): Complete role history with dates, achievements and technologies, plus skills, certifications and education.
-
-- [Résumé (PDF)](https://goortani.com/media/frank-goortani-cto-executive_2026.pdf): CTO résumé, regenerated 2026-09-21 from the reconciled career record.
+- [Full CV (PDF, 6 pages)](https://goortani.com/media/frank-goortani-master-resume_2026.pdf): The same complete record as a file.
+- [Executive résumé (PDF, 2 pages)](https://goortani.com/media/frank-goortani-cto-executive_2026.pdf): Short CTO résumé.
 
 ## Recent essays
 
