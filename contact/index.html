@@ -11,59 +11,46 @@
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <meta name="theme-color" content="#f7f4ee">
+  <meta name="theme-color" content="#eef5fe">
   <link rel="stylesheet" href="../profile.css">
   <script defer src="../assets/analytics.js"></script>
 </head>
 <body>
-  <a href="#contact" class="skip-link">Skip to contact</a>
-  <header class="site-header" aria-label="Site header">
+  <a class="skip-link" href="#contact">Skip to content</a>
+  <header class="site-header">
     <a class="brand" href="../" aria-label="Frank Goortani home">Frank Goortani</a>
-    <nav class="style-switcher" aria-label="Main">
-      <a href="../">Profile</a>
+    <nav aria-label="Main">
+      <a href="../#experience">Experience</a>
+      <a href="../#writing">Writing</a>
       <a href="../cv/" data-track="full_cv_nav_open">Full CV</a>
-      <a href="../media/frank-goortani-cto-executive_2026.pdf" download data-track="resume_pdf_download">Executive résumé (PDF, 2 pages)</a>
-      <a href="./" aria-current="page">Contact</a>
+      <a href="../contact/" aria-current="page" data-track="contact_open">Contact <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </nav>
   </header>
-
-  <main id="contact" class="contact-page">
-    <section aria-labelledby="contact-title">
-      <p class="eyebrow">Contact</p>
-      <h1 id="contact-title">Get in touch.</h1>
-      <p class="lead">Email is the most reliable way to reach Frank. For a quick note or to follow his work, LinkedIn works too.</p>
-
-      <div class="contact-card">
-        <p class="contact-label">Email</p>
-        <p class="contact-email"><a href="mailto:frank@goortani.com" data-track="email_open">frank@goortani.com</a></p>
-        <div class="hero-actions">
-          <button type="button" class="button primary" id="copy-email" data-email="frank@goortani.com">Copy email address</button>
-          <a class="button" href="mailto:frank@goortani.com" data-track="email_open">Open in mail app</a>
-          <a class="button" href="https://www.linkedin.com/in/frankgoortani/" target="_blank" rel="noopener" data-track="linkedin_open">LinkedIn</a>
-        </div>
-        <p class="contact-status" id="copy-status" role="status" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <section class="contact-more" aria-labelledby="more-title">
-      <h2 id="more-title">Elsewhere</h2>
-      <div class="contact-links">
-        <a href="https://architect.solutions/writing/" data-track="writing_open">Essays</a>
-        <a href="https://medium.com/@FrankGoortani" target="_blank" rel="noopener">Medium</a>
-        <a href="https://github.com/FrankGoortani" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://x.com/FrankGoortani" target="_blank" rel="noopener">X</a>
-      </div>
-    </section>
+  <main class="single" id="contact">
+    <h1>Get in touch</h1>
+    <p>Email is the best way to reach me.</p>
+    <a class="address" href="mailto:frank@goortani.com" data-track="email_open">frank@goortani.com <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <div class="actions">
+      <button hidden id="copy-email" data-email="frank@goortani.com">Copy email address</button>
+      <a href="https://www.linkedin.com/in/frankgoortani/" data-track="linkedin_open">LinkedIn <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    </div>
+    <p id="copy-status" role="status"></p>
+    <p>Elsewhere on <a href="https://architect.solutions/writing/" data-track="writing_open">Architect.Solutions</a>, <a href="https://medium.com/@FrankGoortani">Medium</a>, <a href="https://github.com/FrankGoortani">GitHub</a> and <a href="https://x.com/FrankGoortani">X</a>.</p>
   </main>
-
   <footer class="site-footer">
-    <span>Frank Goortani / Ontario, Canada</span>
-    <span><a href="../">Profile</a> · <a href="../cv/">Full CV</a></span>
+    <span>Frank Goortani · Ontario, Canada</span>
+    <span>
+      <a href="mailto:frank@goortani.com" data-track="email_open">Email</a>
+      <a href="https://www.linkedin.com/in/frankgoortani/" data-track="linkedin_open">LinkedIn</a>
+      <a href="https://github.com/FrankGoortani">GitHub</a>
+      <a href="https://medium.com/@FrankGoortani">Medium</a>
+      <a href="https://architect.solutions/">Architect.Solutions</a>
+    </span>
   </footer>
-
   <script>
     (function () {
       var btn = document.getElementById('copy-email');
+      btn.hidden = false;
       var status = document.getElementById('copy-status');
       var email = btn.getAttribute('data-email');
 

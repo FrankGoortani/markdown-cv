@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "sans\",sans-serif",
+        "createdAt": "2026-12-12T16:52:10.570Z",
+        "reason": "Codex verified the detector splits the quoted DM Sans family in the control shorthand. The computed font matches DESIGN.md."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-12T16:52:10.586Z",
+        "reason": "Codex verified the intro copy has generous insets at 390px and 1440px. Only the portrait intentionally meets the edge."
+      }
+    ]
+  }
+}

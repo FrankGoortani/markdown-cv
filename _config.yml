@@ -32,6 +32,9 @@ exclude:
   # caused the 2026-09-04 retirement. The magazine PDF stays excluded.
   - media/frank-goortani-profile-magazine.pdf
   - README.md
+  - PRODUCT.md
+  - DESIGN.md
+  - .impeccable/
   - .gitignore
 
 # Include files that would normally be excluded

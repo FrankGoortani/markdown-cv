@@ -9,45 +9,42 @@
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <meta name="robots" content="noindex, follow">
-  <style>
-    :root { --ink:#18201f; --muted:#53615f; --rule:#d8d1c5; --accent:#0b4f4a; --bg:#f7f4ee; --card:#fffdf8; }
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) { --ink:#e8e6e1; --muted:#9aa5a2; --rule:#333b39; --accent:#7fb2b7; --bg:#14191a; --card:#1b2122; }
-    }
-    :root[data-theme="dark"] { --ink:#e8e6e1; --muted:#9aa5a2; --rule:#333b39; --accent:#7fb2b7; --bg:#14191a; --card:#1b2122; }
-    * { box-sizing: border-box; }
-    body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); line-height:1.55;
-           font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-           display:grid; place-items:center; padding:2rem 16px; }
-    .card { background:var(--card); border:1px solid var(--rule); border-top:4px solid var(--accent);
-            padding:clamp(1.5rem,5vw,2.5rem); max-width:620px; width:100%; }
-    h1 { margin:0 0 .75rem; font-family:ui-serif,Georgia,Cambria,"Times New Roman",serif;
-         font-size:clamp(2rem,6vw,2.8rem); line-height:1.05; }
-    .eyebrow { margin:0 0 .6rem; color:var(--accent); font-size:.78rem; font-weight:800;
-               text-transform:uppercase; letter-spacing:.08em; }
-    p { margin:0 0 1.25rem; color:var(--muted); }
-    .actions { display:flex; flex-wrap:wrap; gap:.6rem; margin-bottom:1.4rem; }
-    a.button { display:inline-flex; align-items:center; min-height:2.75rem; padding:.6rem .95rem;
-               text-decoration:none; border:1px solid var(--rule); color:var(--ink); font-weight:700; font-size:.92rem; }
-    a.button.primary { background:var(--accent); border-color:var(--accent); color:var(--card); }
-    .foot { margin:0; padding-top:1rem; border-top:1px solid var(--rule); font-size:.85rem; }
-    .foot a { color:var(--accent); }
-    .foot span { white-space:nowrap; }
-  </style>
+  <meta name="theme-color" content="#eef5fe">
+  <link rel="stylesheet" href="../profile.css">
   <script defer src="../assets/analytics.js"></script>
 </head>
 <body>
-  <main class="card">
-    <p class="eyebrow">Frank Goortani</p>
+  <a class="skip-link" href="#resume-cto">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Frank Goortani home">Frank Goortani</a>
+    <nav aria-label="Main">
+      <a href="../#experience">Experience</a>
+      <a href="../#writing">Writing</a>
+      <a href="../cv/" data-track="full_cv_nav_open">Full CV</a>
+      <a href="../contact/" data-track="contact_open">Contact <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    </nav>
+  </header>
+  <main class="single" id="resume-cto">
     <h1>CTO résumé</h1>
-    <p>Chief Technology Officer at FasterOutcomes. Production LLM systems, AI engineering leadership, and 25 years of architecture across legal, healthcare, privacy, banking and retail.</p>
+    <p class="position">Frank Goortani · CTO at FasterOutcomes</p>
+    <p>25+ years building software across legal, healthcare, privacy, banking and retail.</p>
     <div class="actions">
-      <a class="button primary" href="../media/frank-goortani-cto-executive_2026.pdf" download data-track="resume_pdf_download">Executive résumé (PDF, 2 pages)</a>
-      <a class="button" href="../cv/">Full CV</a>
-      <a class="button" href="../">Profile</a>
+      <a class="download" href="../media/frank-goortani-cto-executive_2026.pdf" download data-track="resume_pdf_download">Download résumé <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg></a>
+      <a href="../cv/" data-track="full_cv_open">Read full CV online <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </div>
-    <p class="foot"><span>Last updated 2026-11-12</span> · <span><a href="mailto:frank@goortani.com">frank@goortani.com</a></span> · <span><a href="https://www.linkedin.com/in/frankgoortani/">LinkedIn</a></span></p>
+    <p>PDF · 2 pages</p>
   </main>
+  <footer class="site-footer">
+    <span>Frank Goortani · Ontario, Canada</span>
+    <span>
+      <a href="mailto:frank@goortani.com" data-track="email_open">Email</a>
+      <a href="https://www.linkedin.com/in/frankgoortani/" data-track="linkedin_open">LinkedIn</a>
+      <a href="https://github.com/FrankGoortani">GitHub</a>
+      <a href="https://medium.com/@FrankGoortani">Medium</a>
+      <a href="https://architect.solutions/">Architect.Solutions</a>
+    </span>
+  </footer>
 </body>
 </html>
