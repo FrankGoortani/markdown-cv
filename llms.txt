@@ -22,7 +22,7 @@
 
 - [Writing](https://architect.solutions/writing/): Essays on production AI and CTO leadership.
 - [Architect.Solutions](https://architect.solutions/): CTO portfolio and The Centaur CTO book project.
-- [VisionzLab](https://visionzlab.com/): AI architecture and development studio.
+- [VisionzLab](https://visionzlab.com/): An AI studio for small and mid-sized businesses, founded by Frank.
 - [LinkedIn](https://linkedin.com/in/frankgoortani): Professional updates.
 - [Medium](https://medium.com/@FrankGoortani): Technical writing.
 - [GitHub](https://github.com/FrankGoortani): Code and projects.
